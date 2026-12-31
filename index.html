@@ -22,26 +22,36 @@
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
+        <a href="#resume">Resume</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
 
     <section class="hero-content">
-      <p class="eyebrow">Communications • Growth Strategy • Data Analytics</p>
-      <h1>Clear messaging, smart growth, and data that earns its keep.</h1>
-      <p class="intro">
-        I help teams connect strategy with execution across communications, growth, and analytics.
-        I like clean systems, useful insights, and work that makes people say, “oh, that actually helps.”
-      </p>
-      <div class="hero-buttons">
-        <a class="button primary" href="#projects">See Projects</a>
-        <a class="button secondary" href="mailto:cameronbridgwater@gmail.com">Email Me</a>
-        <a class="button tertiary" href="https://www.linkedin.com/in/cameron-lee-bridgwater/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Communications • Growth Strategy • Data Analytics</p>
+          <h1>Clear messaging, smart growth, and data that earns its keep.</h1>
+          <p class="intro">
+            Communications Manager with experience in multi-channel messaging, audience segmentation, and stakeholder engagement.
+            I use audience analytics and data insights to clarify complex messaging, align leadership priorities, and build active digital communities.
+          </p>
+          <div class="hero-buttons">
+            <a class="button primary" href="#projects">See Projects</a>
+            <a class="button secondary" href="Bridgwater_Cameron_Resume_11-21-2026.pdf" download>Download Resume</a>
+            <a class="button tertiary" href="mailto:cameronbridgwater@gmail.com">Email Me</a>
+            <a class="button tertiary" href="https://www.linkedin.com/in/cameron-lee-bridgwater/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="profile_picture.jpg" alt="Portrait of Cameron Bridgwater" />
+        </div>
       </div>
+
       <div class="hero-stats">
-        <div class="stat"><strong>Comms</strong><span>Messaging, campaigns, stakeholder communication</span></div>
-        <div class="stat"><strong>Growth</strong><span>Email testing, retention, conversion thinking</span></div>
-        <div class="stat"><strong>Data</strong><span>Python, SQL, ML, dashboards, storytelling</span></div>
+        <div class="stat"><strong>Comms</strong><span>Multi-channel strategy, donor outreach, stakeholder management</span></div>
+        <div class="stat"><strong>Growth</strong><span>Audience segmentation, message testing, conversion funnels</span></div>
+        <div class="stat"><strong>Data</strong><span>Python, SQL, Excel, audience analytics, visualization</span></div>
       </div>
     </section>
   </header>
@@ -66,12 +76,87 @@
     <section id="projects" class="section">
       <div class="section-heading">
         <p class="section-kicker">Selected Projects</p>
-        <h2>Projects that blend analysis, interpretation, and actual decision-making.</h2>
+        <h2>Campaigns, case studies, and models built for real decisions.</h2>
       </div>
 
-      <div class="card-grid">
-        <article class="card featured">
-          <div class="card-tag">Regression</div>
+      <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" data-filter="comms" role="tab" aria-selected="false">Communications &amp; Strategy</button>
+        <button class="filter-btn" data-filter="data" role="tab" aria-selected="false">Data Analytics</button>
+      </div>
+
+      <div class="card-grid" id="project-grid">
+        <article class="card featured" data-category="comms">
+          <div class="card-tag">Strategic Communications • ICD Global</div>
+          <h3>ICD $2M Global Campaign Executive Summary</h3>
+          <p>
+            Shaped the executive messaging and donor case for support for the International College of Dentists' $2M global campaign by 2028,
+            aligning humanitarian care, education, and operational sustainability into one cohesive narrative.
+          </p>
+          <ul>
+            <li>Structured four funding pillars: GOHLI (30%), Global Visionary Fund (25%), Strategic Financial Reserves (25%), and Enhanced Fellow Experience (20%).</li>
+            <li>Built a nine-tier donor recognition pyramid from Patrons ($500+) to Partners ($200k+).</li>
+            <li>Paired global impact stories with clear calls to action for 12,000 international Fellows.</li>
+          </ul>
+        </article>
+
+        <article class="card featured" data-category="comms">
+          <div class="card-tag">Corporate Partnerships • ICD Global</div>
+          <h3>GOHLI Corporate Partners Deck</h3>
+          <p>
+            Developed the partnership pitch deck for the Global Oral Health Leadership Institute (GOHLI), translating complex global health
+            policy challenges into a compelling sponsorship framework for cross-sector leaders.
+          </p>
+          <ul>
+            <li>Framed the opportunity around 3.7B people affected by oral diseases and a 250+ alumni network across 45+ countries.</li>
+            <li>Outlined 3-year corporate funding tiers: Partner ($300k+), Stakeholder ($150k+), and Sponsor ($75k+).</li>
+            <li>Connected curriculum co-design and Stakeholders' Day access directly to sponsor value.</li>
+          </ul>
+        </article>
+
+        <article class="card featured" data-category="comms">
+          <div class="card-tag">Conversion &amp; UX Copy • HBR</div>
+          <h3>Tripling Subscriber Conversion at Harvard Business Review</h3>
+          <p>
+            Analyzed the on-site reader journey and redesigned metered paywall logic and microcopy to convert high-intent readers into paying subscribers.
+          </p>
+          <ul>
+            <li>Reduced the free article meter from four to two to create an earlier conversion moment.</li>
+            <li>Applied clear "Subscriber-only" hard paywall messaging to high-demand content categories.</li>
+            <li>Delivered a 200% increase in the subscription rate in the first month.</li>
+          </ul>
+        </article>
+
+        <article class="card featured" data-category="comms">
+          <div class="card-tag">Narrative Strategy • Play Rugby USA</div>
+          <h3>Building a Mid-Level Donor Pipeline</h3>
+          <p>
+            Used Salesforce CRM data to identify a high-capacity audience segment, then directed a mini-documentary and precision LinkedIn campaign
+            to turn passive supporters into committed mid-level donors.
+          </p>
+          <ul>
+            <li>Identified expatriate professionals with strong rugby affinity and giving potential.</li>
+            <li>Directed an alumnus-led story tailored to resonate with the persona's values.</li>
+            <li>Raised over $50,000 in a single night at the film's fundraising premiere.</li>
+          </ul>
+        </article>
+
+        <article class="card featured" data-category="comms">
+          <div class="card-tag">Email &amp; Retention • Rugby4All</div>
+          <h3>Data-Driven Inaugural Impact Newsletter</h3>
+          <p>
+            Created Rugby4All's inaugural email-first impact report to show foundational supporters a clear return on their donations,
+            pairing transparent program results with a passionate brand voice.
+          </p>
+          <ul>
+            <li>Achieved a 49.8% unique open rate, nearly double the 25.17% nonprofit industry average.</li>
+            <li>Generated $5,000 in direct donations from the launch send.</li>
+            <li>Documented actionable next steps for sender A/B testing, segmentation, and automated journeys.</li>
+          </ul>
+        </article>
+
+        <article class="card featured" data-category="data">
+          <div class="card-tag">Regression • Data Analytics</div>
           <h3>Facebook Post Interaction</h3>
           <p>
             Modeled Facebook post engagement with Linear, Ridge, and Lasso regression to understand which features drive total interactions.
@@ -84,8 +169,8 @@
           </ul>
         </article>
 
-        <article class="card featured">
-          <div class="card-tag">Classification</div>
+        <article class="card featured" data-category="data">
+          <div class="card-tag">Classification • Data Analytics</div>
           <h3>Fraud Detection Analysis</h3>
           <p>
             Built a fraud detection workflow using exploratory analysis and classification models to study imbalanced transaction data.
@@ -98,8 +183,8 @@
           </ul>
         </article>
 
-        <article class="card featured">
-          <div class="card-tag">Clustering</div>
+        <article class="card featured" data-category="data">
+          <div class="card-tag">Clustering • Data Analytics</div>
           <h3>Audio Recommendation with Lyrical Clusters</h3>
           <p>
             Created a recommendation project that clusters songs by lyrical themes and age so tracks can be grouped by mood, not just genre.
@@ -123,18 +208,121 @@
         <article class="timeline-item">
           <span class="timeline-date">Sep 2025 to Present</span>
           <h3>Communications Specialist, International College of Dentists</h3>
-          <p>Managing digital communications across email, blog, and website channels while supporting a $1M capital campaign and member engagement work.</p>
+          <span class="timeline-location">New York, NY</span>
+          <ul>
+            <li>Delivered reporting on the financial performance and clinical impact of the Global Visionary Fund for senior leadership, corporate partners, and donors.</li>
+            <li>Surveyed 500+ members, analyzed responses, and published key findings for executive stakeholders to measure satisfaction, challenges, and growth opportunities.</li>
+            <li>Refined targeted messaging to 12,000 international members by editing and publishing 3 to 4 articles in the internal monthly newsletter.</li>
+            <li>Created and maintained a landing page for a capital campaign that raised $1 million over a single quarter.</li>
+          </ul>
         </article>
+
         <article class="timeline-item">
           <span class="timeline-date">Apr 2023 to Present</span>
           <h3>Communications Manager, Rugby4All</h3>
-          <p>Leading multi-channel fundraising campaigns, optimizing lifecycle email journeys, and using audience data to support retention and growth.</p>
+          <span class="timeline-location">New York, NY</span>
+          <ul>
+            <li>Directed digital messaging and email distribution across multiple channels with a quarterly target of $100,000 in fundraising revenue.</li>
+            <li>Ran methodical A/B tests on audience copy and subject lines, increasing open rates by 25% and click-through rates by 30%.</li>
+            <li>Doubled active community engagement by analyzing audience interaction trends and refining distribution timing.</li>
+            <li>Partnered with cross-functional teams and delivered quarterly progress briefings to executive directors.</li>
+          </ul>
         </article>
+
         <article class="timeline-item">
           <span class="timeline-date">Jul 2024 to Aug 2025</span>
           <h3>Senior Client Strategist, Piano</h3>
-          <p>Partnered with enterprise clients on product roadmaps, behavior change strategies, and revenue-focused digital initiatives.</p>
+          <span class="timeline-location">New York, NY</span>
+          <ul>
+            <li>Consulted institutional media clients on user engagement data and subscription communication funnels, supporting an average of 15% revenue increase.</li>
+            <li>Analyzed online user behavior and content performance trends to help editorial stakeholders increase subscription conversion rates through better CTA placement.</li>
+            <li>Collaborated with product, marketing, and editorial teams to unite separate departmental goals around central engagement KPIs.</li>
+          </ul>
         </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">Apr 2021 to May 2022</span>
+          <h3>Product Manager, Growth, MultiMedia LLC</h3>
+          <span class="timeline-location">New York, NY</span>
+          <ul>
+            <li>Led cross-functional sprint teams across engineering, design, and marketing to launch feature updates, including an SSO integration that boosted sign-ups by 20%.</li>
+            <li>Established testing workflows to evaluate message clarity and feature adoption, contributing to a 10% lift in monthly active users.</li>
+            <li>Communicated project milestones and usage trends to senior leadership through weekly operational reviews.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">Dec 2018 to May 2020</span>
+          <h3>Digital Marketing Coordinator, Play Rugby USA</h3>
+          <span class="timeline-location">New York, NY</span>
+          <ul>
+            <li>Monitored engagement metrics for fundraising initiatives, testing and iterating social media to expand community reach and triple follower growth.</li>
+            <li>Produced a promotional video highlighting a program success story which helped raise $50,000 at an in-person fundraising event.</li>
+            <li>Prepared weekly and quarterly impact reports to keep board members and senior staff informed on community reach.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="resume" class="section">
+      <div class="section-heading resume-header">
+        <div>
+          <p class="section-kicker">Resume &amp; Credentials</p>
+          <h2>Skills, education, and the downloadable PDF.</h2>
+        </div>
+        <a class="button primary" href="Bridgwater_Cameron_Resume_11-21-2026.pdf" download>Download Resume (PDF)</a>
+      </div>
+
+      <div class="resume-grid">
+        <article class="card">
+          <div class="card-tag">Education</div>
+          <h3>University of Pennsylvania</h3>
+          <p><strong>Bachelor of Arts, Communication</strong> (Concentration in Messages and Marketing)</p>
+          <p class="muted-meta">Philadelphia, PA</p>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Communications &amp; Strategy</div>
+          <h3>Core Competencies</h3>
+          <div class="chip-group">
+            <span class="chip">Multi-Channel Strategy</span>
+            <span class="chip">Audience Segmentation</span>
+            <span class="chip">Message Testing</span>
+            <span class="chip">Stakeholder Management</span>
+            <span class="chip">Content Distribution</span>
+            <span class="chip">Donor Outreach</span>
+            <span class="chip">Community Engagement</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Platforms &amp; Analytics</div>
+          <h3>Tools &amp; Technical Stack</h3>
+          <div class="chip-group">
+            <span class="chip">HTML</span>
+            <span class="chip">MailChimp</span>
+            <span class="chip">WordPress</span>
+            <span class="chip">Buffer</span>
+            <span class="chip">Cognito Forms</span>
+            <span class="chip">iContact</span>
+            <span class="chip">Excel</span>
+            <span class="chip">Audience Analytics</span>
+            <span class="chip">Data Visualization</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="resume-embed-wrap">
+        <iframe
+          class="resume-embed"
+          src="Bridgwater_Cameron_Resume_11-21-2026.pdf"
+          title="Cameron Bridgwater Resume PDF"
+        >
+          <p>
+            Your browser cannot display the PDF inline.
+            <a href="Bridgwater_Cameron_Resume_11-21-2026.pdf" download>Download the PDF here.</a>
+          </p>
+        </iframe>
       </div>
     </section>
 
@@ -148,6 +336,11 @@
           <span>📧</span>
           <strong>Email</strong>
           <small>cameronbridgwater@gmail.com</small>
+        </a>
+        <a class="contact-card" href="tel:+19296919327">
+          <span>📱</span>
+          <strong>Phone</strong>
+          <small>929-691-9327</small>
         </a>
         <a class="contact-card" href="https://www.linkedin.com/in/cameron-lee-bridgwater/" target="_blank" rel="noopener noreferrer">
           <span>🔗</span>
@@ -164,7 +357,9 @@
   </main>
 
   <footer class="footer">
-    <p>Built by Cameron Bridgwater</p>
+    <p>Built by Cameron Bridgwater • New York, NY</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
