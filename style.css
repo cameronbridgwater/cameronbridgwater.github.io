@@ -70,6 +70,7 @@ h1 {
   color: #e2e8f0;
 }
 
+/* Header & Action Buttons */
 .btn {
   display: inline-block;
   padding: 0.65rem 1.15rem;
@@ -84,15 +85,18 @@ h1 {
 .btn-red {
   background: var(--penn-red);
   color: #ffffff;
+  border: 2px solid var(--penn-red);
 }
 
 .btn-red:hover {
   background: var(--penn-red-hover);
+  border-color: var(--penn-red-hover);
 }
 
 .btn-outline {
   border: 2px solid #ffffff;
   color: #ffffff;
+  background: transparent;
 }
 
 .btn-outline:hover {
@@ -199,38 +203,6 @@ h2 {
   color: var(--text);
 }
 
-/* Centered Resume Header */
-.resume-header {
-  text-align: center;
-  margin: 0.5rem 0 1.5rem;
-  padding-bottom: 1rem;
-  border-bottom: 2px solid var(--penn-blue);
-}
-
-.resume-text .resume-name {
-  border-bottom: none;
-  padding-bottom: 0;
-  margin: 0 0 0.25rem;
-  font-size: 1.65rem;
-  color: var(--penn-blue);
-}
-
-.resume-contact {
-  margin: 0;
-  font-size: 0.96rem;
-  font-weight: 600;
-  color: var(--muted);
-}
-
-.resume-contact a {
-  color: var(--penn-red);
-  text-decoration: none;
-}
-
-.resume-contact a:hover {
-  text-decoration: underline;
-}
-
 /* Writing Sample Article Styles */
 .article-figure {
   margin: 1.25rem auto;
@@ -292,16 +264,19 @@ h2 {
   border-radius: 999px;
 }
 
+/* Document / PDF Buttons */
 .doc-btn {
   display: inline-block;
   margin: 0.25rem 0.5rem 1rem 0;
-  padding: 0.45rem 0.9rem;
+  padding: 0.5rem 1rem;
   border: 1.5px solid var(--penn-blue);
+  background: #ffffff;
   color: var(--penn-blue);
   text-decoration: none;
   font-weight: 700;
   font-size: 0.88rem;
   border-radius: 5px;
+  cursor: pointer;
   transition: background 0.2s ease, color 0.2s ease;
 }
 
@@ -310,17 +285,39 @@ h2 {
   color: #ffffff;
 }
 
-/* Resume PDF Preview */
-.pdf-frame {
-  width: 100%;
-  height: 1100px;
-  border: 1px solid #cbd5e1;
-  border-radius: 6px;
-  background: #ffffff;
-  display: block;
+/* Centered Resume Header */
+.resume-header {
+  text-align: center;
+  margin: 0.5rem 0 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--penn-blue);
 }
 
-/* Extracted Resume Text */
+.resume-text .resume-name {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin: 0 0 0.25rem;
+  font-size: 1.65rem;
+  color: var(--penn-blue);
+}
+
+.resume-contact {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.resume-contact a {
+  color: var(--penn-red);
+  text-decoration: none;
+}
+
+.resume-contact a:hover {
+  text-decoration: underline;
+}
+
+/* Extracted Resume Text, Role, Date & Location */
 .resume-text {
   margin: 0.75rem 0 1.25rem;
 }
@@ -372,6 +369,16 @@ h2 {
 .resume-item li {
   font-size: 0.93rem;
   margin-bottom: 0.3rem;
+}
+
+/* Resume PDF Preview */
+.pdf-frame {
+  width: 100%;
+  height: 1100px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  display: block;
 }
 
 /* PDF Slideshow Viewer (Fit to Container Width) */
@@ -450,18 +457,28 @@ h2 {
   color: var(--penn-blue);
 }
 
+/* Footer */
 footer {
   background: var(--penn-blue);
   color: #ffffff;
   text-align: center;
-  padding: 1.25rem;
-  font-size: 0.9rem;
-  border-top: 4px solid var(--penn-red);
+  padding: 1.5rem 1.25rem;
+  font-size: 0.92rem;
+  border-top: 6px solid var(--penn-red);
+}
+
+footer p {
+  margin: 0;
 }
 
 footer a {
   color: #ffd1d1;
   text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 640px) {
