@@ -246,4 +246,231 @@ h2 {
   object-fit: cover;
   object-position: center top;
   border-radius: 8px;
-  border: 1px solid var(--border
+  border: 1px solid var(--border);
+  box-shadow: 0 6px 18px rgba(1, 31, 91, 0.12);
+}
+
+.article-figure figcaption {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 0.35rem;
+}
+
+.article-excerpt {
+  margin: 0 0 1rem;
+  padding: 1rem 1.25rem;
+  background: #f8f9fa;
+  border-left: 4px solid var(--penn-blue);
+  border-radius: 0 6px 6px 0;
+  color: var(--text);
+  font-style: italic;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+.article-excerpt p {
+  margin: 0 0 0.75rem;
+}
+
+.article-excerpt p:last-child {
+  margin-bottom: 0;
+}
+
+.article-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.article-stats span {
+  font-size: 0.84rem;
+  color: var(--penn-blue);
+  background: #edf1f7;
+  border: 1px solid #cbd5e1;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+}
+
+.doc-btn {
+  display: inline-block;
+  margin: 0.25rem 0.5rem 1rem 0;
+  padding: 0.45rem 0.9rem;
+  border: 1.5px solid var(--penn-blue);
+  color: var(--penn-blue);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.88rem;
+  border-radius: 5px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.doc-btn:hover {
+  background: var(--penn-blue);
+  color: #ffffff;
+}
+
+/* Resume PDF Preview */
+.pdf-frame {
+  width: 100%;
+  height: 1100px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  display: block;
+}
+
+/* Extracted Resume Text */
+.resume-text {
+  margin: 0.75rem 0 1.25rem;
+}
+
+.resume-text h3 {
+  color: var(--penn-blue);
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 0.3rem;
+  margin: 1.25rem 0 0.9rem;
+}
+
+.resume-item {
+  padding: 0.85rem 1rem;
+  margin-bottom: 0.85rem;
+  background: #f8f9fa;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--penn-red);
+  border-radius: 6px;
+}
+
+.resume-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.resume-item-header strong {
+  color: var(--penn-blue);
+  font-size: 1rem;
+  flex: 1;
+}
+
+.resume-item-header span {
+  color: var(--penn-red);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-align: right;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.resume-item ul {
+  margin: 0.25rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.resume-item li {
+  font-size: 0.93rem;
+  margin-bottom: 0.3rem;
+}
+
+/* PDF Slideshow Viewer (Fit to Container Width) */
+.pdf-slideshow {
+  width: 100%;
+  margin-top: 0.5rem;
+  background: #edf1f7;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.9rem;
+}
+
+.slideshow-stage {
+  display: block;
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: #d8dee9;
+  border-radius: 6px;
+  padding: 0.75rem;
+  min-height: 260px;
+}
+
+.slideshow-stage canvas {
+  display: block;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(1, 31, 91, 0.14);
+}
+
+.slideshow-fallback-frame {
+  width: 100%;
+  height: 600px;
+  border: 0;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.slideshow-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.slide-btn {
+  appearance: none;
+  border: 1.5px solid var(--penn-blue);
+  background: var(--penn-blue);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.5rem 1.05rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.slide-btn:hover:not(:disabled) {
+  background: var(--penn-red);
+  border-color: var(--penn-red);
+}
+
+.slide-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.slide-counter {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--penn-blue);
+}
+
+footer {
+  background: var(--penn-blue);
+  color: #ffffff;
+  text-align: center;
+  padding: 1.25rem;
+  font-size: 0.9rem;
+  border-top: 4px solid var(--penn-red);
+}
+
+footer a {
+  color: #ffd1d1;
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .resume-item-header {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .resume-item-header span {
+    text-align: left;
+  }
+}
