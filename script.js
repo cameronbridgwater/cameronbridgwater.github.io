@@ -55,12 +55,27 @@ document.addEventListener("DOMContentLoaded", () => {
     function renderPage(num) {
       if (!pdfDoc) return;
       pdfDoc.getPage(num).then((page) => {
-        const viewport = page.getViewport({ scale: 1.5 });
-        canvas.height = viewport.height;
-        canvas.width = viewport.width;
+        const stage = container.querySelector(".slideshow-stage");
+        const availableWidth = stage.clientWidth - 24;
+        const unscaledViewport = page.getViewport({ scale: 1 });
+        const fitScale = availableWidth / unscaledViewport.width;
+        const outputScale = window.devicePixelRatio || 1;
+
+        const viewport = page.getViewport({ scale: fitScale });
+        canvas.width = Math.floor(viewport.width * outputScale);
+        canvas.height = Math.floor(viewport.height * outputScale);
+        canvas.style.width = `${Math.floor(viewport.width)}px`;
+        canvas.style.height = `${Math.floor(viewport.height)}px`;
+
+        const transform =
+          outputScale !== 1 ? [outputScale, 0, 0, outputScale, 0, 0] : null;
 
         if (renderTask) renderTask.cancel();
-        renderTask = page.render({ canvasContext: ctx, viewport });
+        renderTask = page.render({
+          canvasContext: ctx,
+          viewport,
+          transform,
+        });
 
         counter.textContent = `Slide ${num} of ${pdfDoc.numPages}`;
         prevBtn.disabled = num <= 1;
