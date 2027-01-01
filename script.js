@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  console.log("Portfolio site loaded");
+  console.log("Portfolio loaded");
 
   const slideshows = document.querySelectorAll(".pdf-slideshow");
   if (!slideshows.length) return;
@@ -36,9 +36,9 @@ document.addEventListener("DOMContentLoaded", () => {
         <canvas></canvas>
       </div>
       <div class="slideshow-controls">
-        <button class="slide-btn prev-btn" type="button" disabled>← Previous</button>
+        <button class="slide-btn prev-btn" type="button" disabled>&#8592; Previous</button>
         <span class="slide-counter">Loading slides...</span>
-        <button class="slide-btn next-btn" type="button" disabled>Next →</button>
+        <button class="slide-btn next-btn" type="button" disabled>Next &#8594;</button>
       </div>
     `;
 
