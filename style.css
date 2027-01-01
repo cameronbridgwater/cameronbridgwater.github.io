@@ -199,62 +199,6 @@ h2 {
   color: var(--text);
 }
 
-/* Writing Sample Article Styles */
-.article-figure {
-  margin: 0.5rem 0 1.25rem;
-}
-
-.article-img {
-  width: 100%;
-  max-height: 380px;
-  object-fit: cover;
-  border-radius: 6px;
-  border: 1px solid var(--border);
-  display: block;
-}
-
-.article-figure figcaption {
-  font-size: 0.8rem;
-  color: var(--muted);
-  margin-top: 0.35rem;
-}
-
-.article-excerpt {
-  margin: 0 0 1rem;
-  padding: 1rem 1.25rem;
-  background: #f8f9fa;
-  border-left: 4px solid var(--penn-blue);
-  border-radius: 0 6px 6px 0;
-  color: var(--text);
-  font-style: italic;
-  font-size: 0.96rem;
-  line-height: 1.6;
-}
-
-.article-excerpt p {
-  margin: 0 0 0.75rem;
-}
-
-.article-excerpt p:last-child {
-  margin-bottom: 0;
-}
-
-.article-stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-bottom: 1rem;
-}
-
-.article-stats span {
-  font-size: 0.84rem;
-  color: var(--penn-blue);
-  background: #edf1f7;
-  border: 1px solid #cbd5e1;
-  padding: 0.35rem 0.7rem;
-  border-radius: 999px;
-}
-
 .doc-btn {
   display: inline-block;
   margin: 0.25rem 0.5rem 1rem 0;
