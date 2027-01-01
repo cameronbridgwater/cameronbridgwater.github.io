@@ -1,10 +1,33 @@
-console.log("Portfolio site loaded");
+document.addEventListener("DOMContentLoaded", () => {
+  console.log("Portfolio site loaded");
 
-if (window.pdfjsLib) {
+  const slideshows = document.querySelectorAll(".pdf-slideshow");
+  if (!slideshows.length) return;
+
+  function renderFallbackIframe(container, url) {
+    container.innerHTML = `
+      <iframe
+        class="slideshow-fallback-frame"
+        src="${url}#view=FitH"
+        title="PDF Document Preview"
+      >
+        <p>Preview unavailable. <a href="${url}" target="_blank" rel="noopener noreferrer">Open the PDF here.</a></p>
+      </iframe>
+    `;
+  }
+
+  if (!window.pdfjsLib) {
+    slideshows.forEach((container) => {
+      const url = container.dataset.pdf;
+      if (url) renderFallbackIframe(container, url);
+    });
+    return;
+  }
+
   pdfjsLib.GlobalWorkerOptions.workerSrc =
     "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
 
-  document.querySelectorAll(".pdf-slideshow").forEach((container) => {
+  slideshows.forEach((container) => {
     const url = container.dataset.pdf;
     if (!url) return;
 
@@ -64,7 +87,7 @@ if (window.pdfjsLib) {
         renderPage(currentPage);
       })
       .catch(() => {
-        counter.textContent = "Preview unavailable. Use the Open Full PDF button above.";
+        renderFallbackIframe(container, url);
       });
   });
-}
+});
