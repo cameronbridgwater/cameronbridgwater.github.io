@@ -199,6 +199,38 @@ h2 {
   color: var(--text);
 }
 
+/* Centered Resume Header */
+.resume-header {
+  text-align: center;
+  margin: 0.5rem 0 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--penn-blue);
+}
+
+.resume-text .resume-name {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin: 0 0 0.25rem;
+  font-size: 1.65rem;
+  color: var(--penn-blue);
+}
+
+.resume-contact {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.resume-contact a {
+  color: var(--penn-red);
+  text-decoration: none;
+}
+
+.resume-contact a:hover {
+  text-decoration: underline;
+}
+
 /* Writing Sample Article Styles */
 .article-figure {
   margin: 1.25rem auto;
