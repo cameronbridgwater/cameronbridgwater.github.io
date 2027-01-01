@@ -107,19 +107,55 @@
       margin-bottom: 1.75rem;
     }
     .card h3 {
-      margin: 0 0 0.4rem;
+      margin: 0 0 0.75rem;
       color: #011f5b;
+      font-size: 1.35rem;
     }
     .tag {
       font-size: 0.78rem;
       font-weight: 700;
       text-transform: uppercase;
+      letter-spacing: 0.06em;
       color: #990000;
       margin: 0 0 0.35rem;
     }
+    .role-impact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin: 0.75rem 0 1rem;
+    }
+    .ri-box {
+      background: #f8f9fa;
+      border: 1px solid #d8dee9;
+      border-left: 4px solid #011f5b;
+      border-radius: 6px;
+      padding: 0.9rem 1rem;
+    }
+    .ri-box.impact {
+      border-left-color: #990000;
+      background: #fdf8f8;
+    }
+    .ri-label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #011f5b;
+      margin-bottom: 0.3rem;
+    }
+    .ri-box.impact .ri-label {
+      color: #990000;
+    }
+    .ri-box p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: #1a202c;
+    }
     .doc-btn {
       display: inline-block;
-      margin: 0.5rem 0.5rem 1rem 0;
+      margin: 0.25rem 0.5rem 1rem 0;
       padding: 0.45rem 0.9rem;
       border: 1.5px solid #011f5b;
       color: #011f5b;
@@ -127,6 +163,10 @@
       font-weight: 700;
       font-size: 0.88rem;
       border-radius: 5px;
+    }
+    .doc-btn:hover {
+      background: #011f5b;
+      color: #ffffff;
     }
     .pdf-frame {
       width: 100%;
@@ -175,53 +215,13 @@
       <h2>Selected Work Samples</h2>
 
       <article class="card">
-        <p class="tag">Impact Reporting &bull; ICD Global &bull; $9.70 : $1 Return</p>
+        <p class="tag">Impact Reporting &bull; International College of Dentists</p>
         <h3>Global Visionary Fund Humanitarian Impact Report</h3>
-        <p>Audited $152,919.62 in allocations across 43 missions, establishing a $9.70 : $1 care return ratio ($1.48M in free care across 26 countries).</p>
-        <a class="doc-btn" href="./documents/icd-global-visionary-fund.pdf" target="_blank">Open Full PDF</a>
-        <iframe class="pdf-frame" src="./documents/icd-global-visionary-fund.pdf#view=FitH" title="GVF Impact Report"></iframe>
-      </article>
-
-      <article class="card">
-        <p class="tag">Campaign Case Statement &bull; ICD Global &bull; $2M Goal</p>
-        <h3>Building a Legacy of Impact: Executive Summary</h3>
-        <p>Donor-facing case statement framing four funding pillars and a nine-tier recognition pyramid for major gift prospects and corporate partners.</p>
-        <a class="doc-btn" href="./documents//icd-capital-campaign-executive-summary.pdf" target="_blank">Open Full PDF</a>
-        <iframe class="pdf-frame" src="./documents/icd-capital-campagin-executive-summary.pdf#view=FitH" title="ICD Campaign Summary"></iframe>
-      </article>
-
-      <article class="card">
-        <p class="tag">Corporate Partnerships &bull; ICD Global</p>
-        <h3>GOHLI Corporate Partners Deck</h3>
-        <p>Corporate sponsorship deck defining 3-year funding tiers ($75k to $300k+) for the Global Oral Health Leadership Institute.</p>
-        <a class="doc-btn" href="./documents/icd-gohli-corporate-partners-deck.pdf" target="_blank">Open Full PDF</a>
-        <iframe class="pdf-frame" src="./documents/icd-gohli-corporate-partners-deck.pdf#view=FitH" title="GOHLI Partners Deck"></iframe>
-      </article>
-
-      <article class="card">
-        <p class="tag">Conversion, Narrative &amp; Retention &bull; HBR, Play Rugby USA, Rugby4All</p>
-        <h3>Content Strategy Portfolio</h3>
-        <p>Case studies covering HBR paywall optimization (+200% conversion lift), Play Rugby USA ($50K+ in one night), and Rugby4All (49.8% open rate).</p>
-        <a class="doc-btn" href="./documents/content-strategy-portfolio.pdf" target="_blank">Open Full PDF</a>
-        <iframe class="pdf-frame" src="./documents/content-strategy-portfolio.pdf#view=FitH" title="Content Strategy Portfolio"></iframe>
-      </article>
-    </section>
-
-    <section id="resume">
-      <h2>Resume</h2>
-      <article class="card">
-        <a class="doc-btn" href="./documents/resume.pdf" download>Download Resume (PDF)</a>
-        <iframe class="pdf-frame" src="./documents/resume.pdf#view=FitH" title="Cameron Bridgwater Resume"></iframe>
-      </article>
-    </section>
-  </main>
-
-  <footer>
-    <p>
-      Cameron Bridgwater &bull; New York, NY &bull;
-      <a href="mailto:cameronbridgwater@gmail.com">cameronbridgwater@gmail.com</a> &bull;
-      <a href="https://www.linkedin.com/in/cameron-lee-bridgwater/" target="_blank">LinkedIn</a>
-    </p>
-  </footer>
-</body>
-</html>
+        <div class="role-impact-grid">
+          <div class="ri-box">
+            <span class="ri-label">My Role</span>
+            <p>Audited $152,919.62 in total allocations across 43 international missions (separating 67% cash grants from 33% in-kind equipment), surveyed 500+ participants, verified reporting from 20 global project clinics, and authored the full report.</p>
+          </div>
+          <div class="ri-box impact">
+            <span class="ri-label">Impact</span>
+            <p>Established an audited <strong>$9.70 : $1</strong> care return ratio ($1.48M in free care delivered, 25,000+ procedures, 7,300
