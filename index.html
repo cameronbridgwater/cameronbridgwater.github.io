@@ -5,367 +5,587 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cameron Bridgwater | Content Design, Executive Communications &amp; Strategy</title>
   <meta name="description" content="Content design, executive communications, impact reporting, and audience strategy portfolio for Cameron Bridgwater." />
-<link rel="stylesheet" href="style.css?v=12" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
-  <script src="script.js?v=10" defer></script>
-</head>
-<body>
-  <div class="bg-orb orb1"></div>
-  <div class="bg-orb orb2"></div>
-  <div class="bg-grid"></div>
+  <style>
+    :root {
+      --bg: #070b16;
+      --bg2: #0b1220;
+      --surface: rgba(255, 255, 255, 0.08);
+      --surface-strong: rgba(255, 255, 255, 0.12);
+      --text: #eef2ff;
+      --muted: #b8c1d9;
+      --accent: #7c3aed;
+      --accent2: #22c55e;
+      --accent3: #38bdf8;
+      --border: rgba(255, 255, 255, 0.14);
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
 
-  <header class="hero">
-    <nav class="nav">
-      <div class="brand">
-        <span class="brand-dot"></span>
-        <span>Cameron Bridgwater</span>
-      </div>
-      <div class="nav-links">
-        <a href="#about">Profile</a>
-        <a href="#comms-projects">Case Studies</a>
-        <a href="#experience">Experience</a>
-        <a href="#resume">Resume</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
+    * {
+      box-sizing: border-box;
+    }
 
-    <section class="hero-content">
-      <div class="hero-grid">
-        <div class="hero-text">
-          <p class="eyebrow">Content Design • Executive Communications • Impact Reporting</p>
-          <h1>Communication strategies with a product mindset, grounded in user journeys and metrics.</h1>
-          <p class="intro">
-            Over the past seven years, I have built my career across strategic communications, product growth, and analytics.
-            I treat messaging like a product: segmented by audience, tested against clear benchmarks, and measured to align diverse stakeholders around shared priorities.
-          </p>
-          <div class="hero-buttons">
-            <a class="button primary" href="#comms-projects">View Case Studies</a>
-            <a class="button secondary" href="./documents/resume.pdf" download>Download Resume</a>
-            <a class="button tertiary" href="mailto:cameronbridgwater@gmail.com">Email Me</a>
-            <a class="button tertiary" href="https://www.linkedin.com/in/cameron-lee-bridgwater/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          </div>
-        </div>
-        <div class="hero-photo-wrap">
-          <img class="hero-photo" src="./images/profile_picture.png" alt="Portrait of Cameron Bridgwater" />
-          <img class="hero-logo" src="./images/penn-logo.jpg" alt="University of Pennsylvania logo" />
-        </div>
-      </div>
+    html {
+      scroll-behavior: smooth;
+    }
 
-      <div class="hero-stats">
-        <div class="stat"><strong>$9.70 : $1</strong><span>Audited care return per GVF grant dollar</span></div>
-        <div class="stat"><strong>$1M / Qtr</strong><span>Raised through ICD capital campaign</span></div>
-        <div class="stat"><strong>+200% Lift</strong><span>Subscriber conversion at HBR</span></div>
-        <div class="stat"><strong>12,000+</strong><span>International Fellows across 122 sections</span></div>
-      </div>
-    </section>
-  </header>
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(124, 58, 237, 0.25), transparent 30%),
+        radial-gradient(circle at top right, rgba(56, 189, 248, 0.18), transparent 28%),
+        linear-gradient(180deg, var(--bg), var(--bg2));
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
 
-  <main>
-    <section id="about" class="section panel">
-      <div class="section-heading">
-        <p class="section-kicker">Profile</p>
-        <h2>Bridging institutional priorities, executive storytelling, and performance measurement.</h2>
-      </div>
-      <p>
-        I approach communications and content design by translating complex institutional, clinical, and technical initiatives into clear narratives tailored to executives, donors, and end users.
-        At the International College of Dentists, I work closely with executive leadership, campaign cabinet chairs, and Fortune 500 corporate partners like Henry Schein to develop audited impact reports, donor recognition frameworks, and campaign narratives that clarify ROI and protect sponsor trust.
-      </p>
-      <p>
-        Earlier roles in growth product management at MultiMedia and client strategy at Piano sharpened how I partner with engineers, product managers, and C-suite editorial leaders.
-        I lead operational reviews, run controlled A/B tests on conversion funnels, and use SQL, Python, and audience analytics to turn usage trends into commercial and philanthropic strategy.
-      </p>
-    </section>
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-    <section id="comms-projects" class="section">
-      <div class="section-heading">
-        <p class="section-kicker">Selected Work Samples</p>
-        <h2>Case Studies &amp; Operational Impact</h2>
-        <p class="section-sub">
-          Use the Previous and Next controls below each project to flip through the slides directly on this page, or open any PDF full screen.
-        </p>
-      </div>
+    a:hover {
+      opacity: 0.92;
+    }
 
-      <div class="comms-grid">
-        <article class="card comms-card span-2">
-          <div class="card-body">
-            <div class="card-top">
-              <span class="card-tag">Case Study 01 • Impact Reporting • ICD Global</span>
-              <span class="metric-pill">$9.70 : $1 Return</span>
-            </div>
-            <h3>Global Visionary Fund Humanitarian Impact Report</h3>
-            <p>
-              The Global Visionary Fund disbursed grants across 43 international missions, but lacked an audited reporting mechanism to demonstrate fiscal and clinical accountability to the executive board and corporate sponsor Henry Schein Cares.
-            </p>
-            <ul>
-              <li><strong>Approach:</strong> Surveyed 500+ participants to analyze clinic bottlenecks, audited $152,919.62 in total allocations (67% cash grants across 33 projects, 33% in-kind dental equipment across 10 allocations), and verified reporting across 20 global project clinics.</li>
-              <li><strong>Impact:</strong> Established an audited return ratio of $9.70 in free clinical care per $1.00 granted ($1.48M in donated care, 25,000+ procedures, 7,300+ patients treated across 26 countries and 6 continents).</li>
-              <li><strong>Strategic Outcome:</strong> Provided the verified accountability asset that supported board approval for ICD's $2 million global campaign.</li>
-            </ul>
-            <div class="card-actions">
-              <a class="doc-link" href="./documents/icd-global-visionary-fund.pdf" target="_blank" rel="noopener noreferrer">Open Full PDF ↗</a>
-              <a class="doc-link" href="./documents/icd-global-visionary-fund.pdf" download>Download PDF</a>
-            </div>
-            <div class="pdf-slideshow" data-pdf="./documents/icd-global-visionary-fund.pdf"></div>
-          </div>
-        </article>
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.5), transparent 85%);
+      pointer-events: none;
+    }
 
-        <article class="card comms-card span-2">
-          <div class="card-body">
-            <div class="card-top">
-              <span class="card-tag">Campaign Case Statement • ICD Global</span>
-              <span class="metric-pill">$2M Goal by 2028</span>
-            </div>
-            <h3>Building a Legacy of Impact: Executive Summary</h3>
-            <p>
-              Drafted the donor-facing case statement for major gift prospects, corporate partners, and Campaign Cabinet leaders to translate four institutional priorities into clear philanthropic investment opportunities.
-            </p>
-            <ul>
-              <li>Structured four funding pillars: GVF (30%), Enhanced Fellow Experience (25%), GOHLI (20%), and Long-Term Strategic Financial Reserves (25%).</li>
-              <li>Built a nine-tier donor recognition pyramid from Patrons ($500+) to Partners ($200k+), paired with field testimonials and executive endorsements.</li>
-            </ul>
-            <div class="card-actions">
-              <a class="doc-link" href="./documents/icd-capital-campagin-executive-summary.pdf" target="_blank" rel="noopener noreferrer">Open Full PDF ↗</a>
-              <a class="doc-link" href="./documents/icd-capital-campagin-executive-summary.pdf" download>Download PDF</a>
-            </div>
-            <div class="pdf-slideshow" data-pdf="./documents/icd-capital-campagin-executive-summary.pdf"></div>
-          </div>
-        </article>
+    .bg-orb {
+      position: fixed;
+      border-radius: 999px;
+      filter: blur(30px);
+      opacity: 0.55;
+      pointer-events: none;
+    }
 
-        <article class="card comms-card span-2">
-          <div class="card-body">
-            <div class="card-top">
-              <span class="card-tag">Corporate Partnerships • ICD Global</span>
-              <span class="metric-pill">$75K to $300K+ Tiers</span>
-            </div>
-            <h3>GOHLI Corporate Partners Deck</h3>
-            <p>
-              Developed the corporate sponsorship deck for the Global Oral Health Leadership Institute (GOHLI), framing complex global health policy challenges into actionable public-private partnerships.
-            </p>
-            <ul>
-              <li>Positioned the institute around 3.7 billion people affected by oral diseases and a 250+ alumni network across 45+ countries.</li>
-              <li>Defined 3-year funding tiers: Partner ($300k+), Stakeholder ($150k+), and Sponsor ($75k+).</li>
-            </ul>
-            <div class="card-actions">
-              <a class="doc-link" href="./documents/icd-gohli-corporate-partners-deck.pdf" target="_blank" rel="noopener noreferrer">Open Full PDF ↗</a>
-              <a class="doc-link" href="./documents/icd-gohli-corporate-partners-deck.pdf" download>Download PDF</a>
-            </div>
-            <div class="pdf-slideshow" data-pdf="./documents/icd-gohli-corporate-partners-deck.pdf"></div>
-          </div>
-        </article>
+    .orb1 {
+      width: 260px;
+      height: 260px;
+      background: rgba(124, 58, 237, 0.45);
+      top: 6%;
+      right: -60px;
+    }
 
-        <article class="card comms-card span-2">
-          <div class="card-body">
-            <div class="card-top">
-              <span class="card-tag">Case Studies Bundle • HBR, Play Rugby USA &amp; Rugby4All</span>
-              <span class="metric-pill">+200% Lift • $50K+ • 49.8% Opens</span>
-            </div>
-            <h3>Content Strategy Portfolio: Conversion, Narrative &amp; Retention</h3>
-            <p>
-              Full case studies covering Harvard Business Review's in-product paywall optimization (+200% conversion lift, 3x subscriber run-rate), Play Rugby USA's mid-level donor pipeline ($50K+ raised in one night), and Rugby4All's inaugural impact newsletter (49.8% open rate).
-            </p>
-            <div class="card-actions">
-              <a class="doc-link" href="./documents/content-strategy-portfolio.pdf" target="_blank" rel="noopener noreferrer">Open Full PDF ↗</a>
-              <a class="doc-link" href="./documents/content-strategy-portfolio.pdf" download>Download PDF</a>
-            </div>
-            <div class="pdf-slideshow" data-pdf="./documents/content-strategy-portfolio.pdf"></div>
-          </div>
-        </article>
+    .orb2 {
+      width: 220px;
+      height: 220px;
+      background: rgba(34, 197, 94, 0.35);
+      bottom: 10%;
+      left: -70px;
+    }
 
-        <article class="card comms-card">
-          <div class="card-body">
-            <div class="card-top">
-              <span class="card-tag">Case Study 02 • Executive Storytelling • ICD Connect</span>
-              <span class="metric-pill">$1M Raised in One Quarter</span>
-            </div>
-            <h3>CBS "60 Minutes" Feature Story: Remote Area Medical</h3>
-            <p>
-              Following the April 2026 CBS <em>60 Minutes</em> feature on Remote Area Medical (RAM), I pitched, interviewed, and authored a feature on RAM Dental Director Dr. John Osborn, an active ICD Fellow, for <em>ICD Connect</em>.
-            </p>
-            <ul>
-              <li><strong>Strategy:</strong> Linked RAM's operational scale (1,200 weekend patients, 65% dental demand, 2-to-1 care ratio) directly to the Henry Schein Cares partnership and the Global Visionary Fund.</li>
-              <li><strong>Impact:</strong> Activated 12,000 international Fellows across 122 regional sections, fueling support for a capital campaign that raised $1 million in a single quarter.</li>
-            </ul>
-          </div>
-        </article>
+    .hero {
+      padding: 1.5rem 1.25rem 3rem;
+      position: relative;
+      z-index: 1;
+    }
 
-        <article class="card comms-card">
-          <div class="card-body">
-            <div class="card-top">
-              <span class="card-tag">Case Study 03 • Content Design &amp; A/B Testing • HBR</span>
-              <span class="metric-pill">+200% Conversion Lift</span>
-            </div>
-            <h3>HBR In-Product Content Journey Optimization</h3>
-            <p>
-              As a Senior Client Strategist at Piano, I addressed stalled on-site conversion for Harvard Business Review under a loose four-article metered access model.
-            </p>
-            <ul>
-              <li><strong>Approach:</strong> Mapped the legacy 4-article friction funnel against a 2-article intent-driven flow with an Article 2 soft nudge and clear "Subscriber-only" hard paywall modals on premium category hubs.</li>
-              <li><strong>Impact:</strong> Delivered a +200% conversion lift (3x subscriber run-rate) and contributed to an average 15% client ARR gain following live product adoption.</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
+    .nav,
+    .hero-content,
+    .section,
+    .footer {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
 
-    <section id="experience" class="section panel">
-      <div class="section-heading">
-        <p class="section-kicker">Experience</p>
-        <h2>Cross-functional leadership across communications, product, and strategy.</h2>
-      </div>
-      <div class="timeline">
-        <article class="timeline-item">
-          <span class="timeline-date">Sep 2025 to Present</span>
-          <h3>Communications Specialist, International College of Dentists</h3>
-          <span class="timeline-location">New York, NY</span>
-          <ul>
-            <li>Delivered audited financial and clinical impact reporting for the Global Visionary Fund to senior leadership, corporate partners, and donors.</li>
-            <li>Surveyed 500+ members, analyzed responses, and published key findings for executive stakeholders to measure satisfaction, challenges, and growth opportunities.</li>
-            <li>Refined targeted messaging to 12,000 international Fellows across 122 global sections by editing and publishing monthly <em>ICD Connect</em> features.</li>
-            <li>Created and maintained a landing page for a capital campaign that raised $1 million over a single quarter.</li>
-          </ul>
-        </article>
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: 0.5rem 0 2.5rem;
+    }
 
-        <article class="timeline-item">
-          <span class="timeline-date">Apr 2023 to Present</span>
-          <h3>Communications Manager, Rugby4All</h3>
-          <span class="timeline-location">New York, NY</span>
-          <ul>
-            <li>Directed digital messaging and email distribution across multiple channels with a quarterly target of $100,000 in fundraising revenue.</li>
-            <li>Ran methodical A/B tests on audience copy and subject lines, increasing open rates by 25% and click-through rates by 30%.</li>
-            <li>Doubled active community engagement by analyzing audience interaction trends and refining distribution timing.</li>
-            <li>Partnered with cross-functional teams and delivered quarterly progress briefings to executive directors.</li>
-          </ul>
-        </article>
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+    }
 
-        <article class="timeline-item">
-          <span class="timeline-date">Jul 2024 to Aug 2025</span>
-          <h3>Senior Client Strategist, Piano</h3>
-          <span class="timeline-location">New York, NY</span>
-          <ul>
-            <li>Consulted institutional media clients on user engagement data and subscription communication funnels, supporting an average of 15% revenue increase.</li>
-            <li>Analyzed online user behavior and content performance trends to help editorial stakeholders increase subscription conversion rates through better CTA placement.</li>
-            <li>Collaborated with product, marketing, and editorial teams to unite separate departmental goals around central engagement KPIs.</li>
-          </ul>
-        </article>
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent3), var(--accent));
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.55);
+    }
 
-        <article class="timeline-item">
-          <span class="timeline-date">Apr 2021 to May 2022</span>
-          <h3>Product Manager, Growth, MultiMedia LLC</h3>
-          <span class="timeline-location">New York, NY</span>
-          <ul>
-            <li>Led cross-functional sprint teams across engineering, design, and marketing to launch feature updates, including an SSO integration that boosted sign-ups by 20%.</li>
-            <li>Established testing workflows to evaluate message clarity and feature adoption, contributing to a 10% lift in monthly active users.</li>
-            <li>Communicated project milestones and usage trends to senior leadership through weekly operational reviews.</li>
-          </ul>
-        </article>
+    .nav-links {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      color: var(--muted);
+    }
 
-        <article class="timeline-item">
-          <span class="timeline-date">Dec 2018 to May 2020</span>
-          <h3>Digital Marketing Coordinator, Play Rugby USA</h3>
-          <span class="timeline-location">New York, NY</span>
-          <ul>
-            <li>Monitored engagement metrics for fundraising initiatives, testing and iterating social media to expand community reach and triple follower growth.</li>
-            <li>Produced a promotional video highlighting a program success story which helped raise $50,000 at an in-person fundraising event.</li>
-            <li>Prepared weekly and quarterly impact reports to keep board members and senior staff informed on community reach.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+    .nav-links a {
+      padding: 0.4rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.94rem;
+    }
 
-    <section id="resume" class="section">
-      <div class="section-heading resume-header">
-        <div>
-          <p class="section-kicker">Resume &amp; Credentials</p>
-          <h2>Skills, education, and the downloadable PDF.</h2>
-        </div>
-        <a class="button primary" href="./documents/resume.pdf" download>Download Resume (PDF)</a>
-      </div>
+    .nav-links a:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+    }
 
-      <div class="resume-grid">
-        <article class="card">
-          <div class="card-tag">Education</div>
-          <h3>University of Pennsylvania</h3>
-          <p><strong>Bachelor of Arts, Communication</strong> (Concentration in Messages and Marketing)</p>
-          <p class="muted-meta">Philadelphia, PA</p>
-        </article>
+    .hero-content {
+      padding: 1rem 0 0;
+    }
 
-        <article class="card">
-          <div class="card-tag">Domain Focus</div>
-          <h3>Core Competencies</h3>
-          <div class="chip-group">
-            <span class="chip">Content Design</span>
-            <span class="chip">Executive Communication</span>
-            <span class="chip">Funnel Optimization</span>
-            <span class="chip">Donor Relations &amp; Stewardship</span>
-            <span class="chip">Impact Reporting</span>
-            <span class="chip">Audience Segmentation</span>
-            <span class="chip">Stakeholder Management</span>
-          </div>
-        </article>
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(240px, 310px);
+      gap: 2.5rem;
+      align-items: center;
+    }
 
-        <article class="card">
-          <div class="card-tag">Technical &amp; Marketing Systems</div>
-          <h3>Tools &amp; Stack</h3>
-          <div class="chip-group">
-            <span class="chip">SQL</span>
-            <span class="chip">Python</span>
-            <span class="chip">HTML/CSS</span>
-            <span class="chip">A/B Testing</span>
-            <span class="chip">MailChimp</span>
-            <span class="chip">WordPress</span>
-            <span class="chip">iContact</span>
-            <span class="chip">Excel</span>
-            <span class="chip">Audience Analytics</span>
-          </div>
-        </article>
-      </div>
+    .hero-photo-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
 
-      <div class="resume-embed-wrap">
-        <iframe
-          class="resume-embed"
-          src="./documents/resume.pdf#view=FitH"
-          title="Cameron Bridgwater Resume PDF"
-        >
-          <p>
-            Your browser cannot display the PDF inline.
-            <a href="./documents/resume.pdf" download>Download the PDF here.</a>
-          </p>
-        </iframe>
-      </div>
-    </section>
+    .hero-photo {
+      width: 100%;
+      max-width: 290px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 28px;
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.45),
+        0 0 0 6px rgba(124, 58, 237, 0.16);
+      background: var(--bg2);
+    }
 
-    <section id="contact" class="section contact-panel">
-      <div class="section-heading">
-        <p class="section-kicker">Contact</p>
-        <h2>Available for senior communications, content design, and strategy roles.</h2>
-      </div>
-      <div class="contact-links">
-        <a class="contact-card" href="mailto:cameronbridgwater@gmail.com">
-          <span>📧</span>
-          <strong>Email</strong>
-          <small>cameronbridgwater@gmail.com</small>
-        </a>
-        <a class="contact-card" href="tel:+19296919327">
-          <span>📱</span>
-          <strong>Phone</strong>
-          <small>929-691-9327</small>
-        </a>
-        <a class="contact-card" href="https://www.linkedin.com/in/cameron-lee-bridgwater/" target="_blank" rel="noopener noreferrer">
-          <span>🔗</span>
-          <strong>LinkedIn</strong>
-          <small>cameron-lee-bridgwater</small>
-        </a>
-        <a class="contact-card" href="https://github.com/cameronbridgwater" target="_blank" rel="noopener noreferrer">
-          <span>💻</span>
-          <strong>GitHub</strong>
-          <small>cameronbridgwater</small>
-        </a>
-      </div>
-    </section>
-  </main>
+    .hero-logo {
+      width: 100%;
+      max-width: 190px;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      background: #ffffff;
+      padding: 0.45rem 0.75rem;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+    }
 
-  <footer class="footer">
-    <p>Cameron Bridgwater • New York, NY</p>
-  </footer>
-</body>
-</html>
+    .eyebrow,
+    .section-kicker {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.78rem;
+      color: #c4b5fd;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0.75rem 0 1rem;
+      font-size: clamp(2.4rem, 5vw, 4.2rem);
+      line-height: 1.03;
+      max-width: 900px;
+    }
+
+    .intro {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 1.65;
+    }
+
+    .hero-buttons {
+      margin-top: 1.75rem;
+      display: flex;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.9rem 1.25rem;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button.primary {
+      background: linear-gradient(135deg, var(--accent), #4f46e5);
+      border-color: transparent;
+      box-shadow: 0 14px 28px rgba(124, 58, 237, 0.25);
+    }
+
+    .button.secondary,
+    .button.tertiary {
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 2.5rem;
+    }
+
+    .stat {
+      padding: 1.1rem 1.15rem;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 18px;
+      backdrop-filter: blur(10px);
+    }
+
+    .stat strong {
+      display: block;
+      margin-bottom: 0.3rem;
+      font-size: 1.25rem;
+      color: #fff;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .section {
+      padding: 3.5rem 1.25rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .panel,
+    .card,
+    .contact-card {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px);
+    }
+
+    .panel {
+      border-radius: 28px;
+      padding: 3rem 2rem;
+    }
+
+    .section-heading {
+      margin-bottom: 1.75rem;
+    }
+
+    .section-heading h2 {
+      margin: 0.35rem 0 0.65rem;
+      font-size: clamp(1.65rem, 3vw, 2.45rem);
+      max-width: 780px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      max-width: 700px;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    .comms-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.35rem;
+    }
+
+    .span-2 {
+      grid-column: span 2;
+    }
+
+    .card {
+      border-radius: 22px;
+      padding: 1.5rem;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(196, 181, 253, 0.38);
+    }
+
+    .comms-card {
+      background: linear-gradient(160deg, rgba(124, 58, 237, 0.14), rgba(255, 255, 255, 0.06) 55%);
+      border-color: rgba(196, 181, 253, 0.22);
+    }
+
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.85rem;
+    }
+
+    .card-tag {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: #d8b4fe;
+    }
+
+    .metric-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #a7f3d0;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.32);
+      padding: 0.28rem 0.68rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .card h3 {
+      margin: 0 0 0.65rem;
+      font-size: 1.32rem;
+      line-height: 1.25;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .card ul {
+      margin: 1rem 0 0;
+      padding-left: 1.15rem;
+    }
+
+    .card li {
+      margin-bottom: 0.45rem;
+      color: var(--muted);
+      font-size: 0.93rem;
+      line-height: 1.5;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1.15rem;
+    }
+
+    .doc-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #7dd3fc;
+      padding: 0.55rem 0.95rem;
+      border-radius: 12px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .doc-link:hover {
+      background: rgba(56, 189, 248, 0.22);
+      transform: translateY(-1px);
+    }
+
+    /* PDF Slideshow Viewer with Visible Mouse Scrollbar */
+    .pdf-slideshow {
+      width: 100%;
+      max-width: 100%;
+      margin: 1.5rem 0 0;
+      background: rgba(11, 18, 32, 0.95);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+
+    .slideshow-stage {
+      display: block;
+      width: 100%;
+      overflow-x: scroll;
+      overflow-y: auto;
+      background: #070b16;
+      border-radius: 12px;
+      padding: 0.75rem;
+      min-height: 280px;
+      scrollbar-width: auto;
+      scrollbar-color: #7c3aed #0b1220;
+    }
+
+    .slideshow-stage::-webkit-scrollbar {
+      height: 14px;
+      width: 14px;
+    }
+
+    .slideshow-stage::-webkit-scrollbar-track {
+      background: #0b1220;
+      border-radius: 8px;
+    }
+
+    .slideshow-stage::-webkit-scrollbar-thumb {
+      background: #7c3aed;
+      border-radius: 8px;
+      border: 2px solid #0b1220;
+    }
+
+    .slideshow-stage::-webkit-scrollbar-thumb:hover {
+      background: #9f67ff;
+    }
+
+    .slideshow-stage canvas {
+      display: block;
+      max-width: none !important;
+      height: auto !important;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 6px;
+    }
+
+    .slideshow-fallback-frame {
+      width: 100%;
+      height: 82vh;
+      min-height: 680px;
+      border: 0;
+      border-radius: 8px;
+      background: #ffffff;
+    }
+
+    .slideshow-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 0.9rem;
+      flex-wrap: wrap;
+    }
+
+    .slide-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 0.55rem 1.1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .slide-btn:hover:not(:disabled) {
+      background: linear-gradient(135deg, var(--accent), #4f46e5);
+      border-color: transparent;
+      transform: translateY(-1px);
+    }
+
+    .slide-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .slide-counter {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .timeline-item {
+      padding: 1.35rem 1.45rem;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+    }
+
+    .timeline-date {
+      display: inline-block;
+      color: #a7f3d0;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+
+    .timeline-item h3 {
+      margin: 0.1rem 0 0.2rem;
+    }
+
+    .timeline-location {
+      display: inline-block;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .timeline-item ul {
+      margin: 0.35rem 0 0;
+      padding-left: 1.15rem;
+    }
+
+    .timeline-item li {
+      color: var(--muted);
+      font-size: 0.94rem;
+      line-height: 1.55;
+      margin-bottom: 0.4rem;
+    }
+
+    /* Resume Section */
+    .resume-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .resume-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .muted-meta {
+      font-size: 0.88rem;
+      margin-top: 0.3rem;
+    }
+
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap
