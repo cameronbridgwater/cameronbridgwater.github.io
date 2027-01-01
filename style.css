@@ -342,6 +342,40 @@ h2 {
   box-shadow: 0 6px 18px rgba(1, 31, 91, 0.12);
 }
 
+.resume-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.resume-item-header strong {
+  color: var(--penn-blue);
+  font-size: 1rem;
+  flex: 1;
+}
+
+.resume-item-header span {
+  color: var(--penn-red);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-align: right;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .resume-item-header {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .resume-item-header span {
+    text-align: left;
+  }
+}
+
 footer {
   background: var(--penn-blue);
   color: #ffffff;
