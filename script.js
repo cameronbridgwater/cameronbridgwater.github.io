@@ -1,23 +1,70 @@
 console.log("Portfolio site loaded");
 
-const filterButtons = document.querySelectorAll(".filter-btn");
-const projectCards = document.querySelectorAll("#project-grid .card");
+if (window.pdfjsLib) {
+  pdfjsLib.GlobalWorkerOptions.workerSrc =
+    "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
 
-filterButtons.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const filter = btn.dataset.filter;
+  document.querySelectorAll(".pdf-slideshow").forEach((container) => {
+    const url = container.dataset.pdf;
+    if (!url) return;
 
-    filterButtons.forEach((b) => {
-      b.classList.remove("active");
-      b.setAttribute("aria-selected", "false");
+    container.innerHTML = `
+      <div class="slideshow-stage">
+        <canvas></canvas>
+      </div>
+      <div class="slideshow-controls">
+        <button class="slide-btn prev-btn" type="button" disabled>← Previous</button>
+        <span class="slide-counter">Loading slides...</span>
+        <button class="slide-btn next-btn" type="button" disabled>Next →</button>
+      </div>
+    `;
+
+    const canvas = container.querySelector("canvas");
+    const ctx = canvas.getContext("2d");
+    const prevBtn = container.querySelector(".prev-btn");
+    const nextBtn = container.querySelector(".next-btn");
+    const counter = container.querySelector(".slide-counter");
+
+    let pdfDoc = null;
+    let currentPage = 1;
+    let renderTask = null;
+
+    function renderPage(num) {
+      if (!pdfDoc) return;
+      pdfDoc.getPage(num).then((page) => {
+        const viewport = page.getViewport({ scale: 1.75 });
+        canvas.height = viewport.height;
+        canvas.width = viewport.width;
+
+        if (renderTask) renderTask.cancel();
+        renderTask = page.render({ canvasContext: ctx, viewport });
+
+        counter.textContent = `Slide ${num} of ${pdfDoc.numPages}`;
+        prevBtn.disabled = num <= 1;
+        nextBtn.disabled = num >= pdfDoc.numPages;
+      });
+    }
+
+    prevBtn.addEventListener("click", () => {
+      if (currentPage <= 1) return;
+      currentPage -= 1;
+      renderPage(currentPage);
     });
 
-    btn.classList.add("active");
-    btn.setAttribute("aria-selected", "true");
-
-    projectCards.forEach((card) => {
-      const matches = filter === "all" || card.dataset.category === filter;
-      card.classList.toggle("hidden", !matches);
+    nextBtn.addEventListener("click", () => {
+      if (!pdfDoc || currentPage >= pdfDoc.numPages) return;
+      currentPage += 1;
+      renderPage(currentPage);
     });
+
+    pdfjsLib
+      .getDocument(url)
+      .promise.then((doc) => {
+        pdfDoc = doc;
+        renderPage(currentPage);
+      })
+      .catch(() => {
+        counter.textContent = "Preview unavailable. Use the Open Full PDF button above.";
+      });
   });
-});
+}
