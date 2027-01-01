@@ -4,28 +4,17 @@ document.addEventListener("DOMContentLoaded", () => {
   const slideshows = document.querySelectorAll(".pdf-slideshow");
   if (!slideshows.length) return;
 
-function renderPage(num) {
-      if (!pdfDoc) return;
-      pdfDoc.getPage(num).then((page) => {
-        const containerWidth = container.querySelector(".slideshow-stage").clientWidth || 800;
-        const baseViewport = page.getViewport({ scale: 1 });
-        const fitScale = containerWidth / baseViewport.width;
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        const viewport = page.getViewport({ scale: fitScale * dpr });
-
-        canvas.width = Math.floor(viewport.width);
-        canvas.height = Math.floor(viewport.height);
-        canvas.style.width = `${Math.floor(baseViewport.width * fitScale)}px`;
-        canvas.style.height = `${Math.floor(baseViewport.height * fitScale)}px`;
-
-        if (renderTask) renderTask.cancel();
-        renderTask = page.render({ canvasContext: ctx, viewport });
-
-        counter.textContent = `Slide ${num} of ${pdfDoc.numPages}`;
-        prevBtn.disabled = num <= 1;
-        nextBtn.disabled = num >= pdfDoc.numPages;
-      });
-    }
+  function renderFallbackIframe(container, url) {
+    container.innerHTML = `
+      <iframe
+        class="slideshow-fallback-frame"
+        src="${url}#view=FitH"
+        title="PDF Document Preview"
+      >
+        <p>Preview unavailable. <a href="${url}" target="_blank" rel="noopener noreferrer">Open the PDF here.</a></p>
+      </iframe>
+    `;
+  }
 
   if (!window.pdfjsLib) {
     slideshows.forEach((container) => {
@@ -66,7 +55,7 @@ function renderPage(num) {
     function renderPage(num) {
       if (!pdfDoc) return;
       pdfDoc.getPage(num).then((page) => {
-        const viewport = page.getViewport({ scale: 1.75 });
+        const viewport = page.getViewport({ scale: 1.5 });
         canvas.height = viewport.height;
         canvas.width = viewport.width;
 
